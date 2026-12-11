@@ -1,0 +1,12 @@
+SMART HOME CYBERSECURITY MODEL
+
+COMPONENTS LIST:
+
+1.ESP32 Development Board
+2.ESP32-CAM(Facing Front)
+3.PIT Motion Sensor(HC-SR501)
+4.16*2 LCD Display
+5.Buzzer
+6.LEDs
+7.Jumper Wires
+8.Breadboard / Power Supply
